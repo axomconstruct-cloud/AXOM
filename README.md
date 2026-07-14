@@ -69,3 +69,4 @@ The admin dashboard now contains `gallery`, `team_members`, and `partners` tabs.
 ### Payment security
 
 The dashboard stores only public presentation settings such as UPI ID, QR image, minimum donation, and receipt name. Keep `RAZORPAY_KEY_SECRET` and `SUPABASE_SERVICE_ROLE_KEY` only in Vercel environment variables. Never expose either secret in frontend code.
+# AXOM
